@@ -11,7 +11,7 @@ Follow these three steps to set up the homebrew app on your microSD card and ins
 
 ---
 
-## 1. Download `ounce2nx.nro` and Game Files
+## 1. Download ounce2nx and Game Files
 
 1. Go to the [Ounce2NX GitHub Releases](https://github.com/traumzip/Ounce2NX/releases) page to download the latest `ounce2nx.nro` homebrew file (alongside any required companion files from the release).
 2. You can also obtain the required files directly from the [**Magic Monkei**](https://dashboard.magicmonkei.com/pt/signup?ref=opennx) Tinfoil repository.
