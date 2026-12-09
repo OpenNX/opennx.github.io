@@ -17,11 +17,11 @@ In this guide, we will walk you through transitioning from the outdated Tinfoil 
 
 ### Why Choose Cyberfoil Over Tinfoil?
 
-* **Active Development:** Fully compatible with latest firmwares without needing unstable community patches.
-* **Performance:** Cyberfoil boots rapidly and runs with a much lighter footprint on your custom firmware.
-* **Modern UI:** No crowded menus or confusing layouts; it features an intuitive design built for quick navigation.
-* **Open Source:** Transparent development with regular, community-driven fixes.
-* **Standardized Language Handling:** Avoids the common language code system errors that often plague Tinfoil configurations (such as improperly parsed regional codes like `en-US` or `en-GB`).
+- **Active Development:** Fully compatible with latest firmwares without needing unstable community patches.
+- **Performance:** Cyberfoil boots rapidly and runs with a much lighter footprint on your custom firmware.
+- **Modern UI:** No crowded menus or confusing layouts; it features an intuitive design built for quick navigation.
+- **Open Source:** Transparent development with regular, community-driven fixes.
+- **Standardized Language Handling:** Avoids the common language code system errors that often plague Tinfoil configurations (such as improperly parsed regional codes like `en-US` or `en-GB`).
 
 ---
 
@@ -61,17 +61,17 @@ Once opened, you will be greeted by Cyberfoil's clean, modern tile layout:
 Cyberfoil reads clean JSON index configurations rather than traditional, bloated index URLs. Below are the setup steps for the major index sources supported by the Cyberfoil ecosystem.
 
 To begin adding any shop, navigate to the setup interface first:
-* On the Cyberfoil homepage, select the **Settings** gear tile. 
-* Press **L** or **R** to open the **Remote** (or *Shop*) tab on the sidebar.
-* Select **Add new shop**.
+- On the Cyberfoil homepage, select the **Settings** gear tile. 
+- Press **L** or **R** to open the **Remote** (or *Shop*) tab on the sidebar.
+- Select **Add new shop**.
 
 #### Option A: The Public OpenNX Forwarder
 1. Set the Protocol to **HTTPS**.
 2. Set the Port to **Use default (443)**.
 3. Input the server details:
-   * **Host:** `opennx.github.io`
-   * **Path:** `/cyberfoil.json`
-   * **Title:** `Open NX`
+  - **Host:** `opennx.github.io`
+  - **Path:** `/cyberfoil.json`
+  - **Title:** `Open NX`
    *(Leave Username and Password completely blank).*
 4. Enable **Tinfoil Mode (legacy shop compatibility)** by checking the box before exiting.
 
@@ -90,21 +90,21 @@ To begin adding any shop, navigate to the setup interface first:
 6. Fill in your private password from your [Magic Monkei Dashboard](https://dashboard.magicmonkei.com/pt/signup?ref=opennx), then press OK.
 7. Confirm to add the shop to your favorites — **Yes**.
 
-#### Option C: [Pixel Goblin](https://pixelgoblin.link/r/awarelocale28) Private Server
+#### Option C: [GameUpdate](https://gameupdate.org/r/trsfe5km) Private Server
 
 **Registration:**
-1. Before setting up your console, visit the [Pixel Goblin Sign-up Page](https://pixelgoblin.link/r/awarelocale28) to secure your active community access.
+1. Before setting up your console, visit the [GameUpdate Sign-up Page](https://gameupdate.org/r/trsfe5km) to secure your active community access.
 2. Note down the specialized Username and Password credentials assigned to your profile.
 
 **Console Setup:**
-1. Enter the shop name: `Pixel Goblin`, then press OK.
+1. Enter the shop name: `GameUpdate`, then press OK.
 2. Select Protocol **HTTPS**.
 3. Fill in the server details:
-   * **Host:** `pixelgoblin.link`
-   * **Port:** `443`
-   * **Path:** `/api/shop`
-4. Enter your unique **Username** and **Password** from your private [Pixel Goblin Registration Fields](https://pixelgoblin.link/r/awarelocale28).
-5. Confirm. [Pixel Goblin](https://pixelgoblin.link/r/awarelocale28) will now appear in your active shop list.
+  - **Host:** `gameupdate.org`
+  - **Port:** `443`
+  - **Path:** `/api/shop`
+4. Enter your unique **Username** and **Password** from your private [GameUpdate Registration Fields](https://gameupdate.org/r/trsfe5km).
+5. Confirm. [GameUpdate](https://gameupdate.org/r/trsfe5km) will now appear in your active shop list.
 
 ---
 
@@ -118,7 +118,7 @@ Once your chosen network paths are locked in:
 
 ### Verifying Repositories & Uptime Troubleshooting
 
-Because the underlying libraries and indices shift over time, you can actively inspect current configurations or find alternative public configurations like [Magic Monkei](https://dashboard.magicmonkei.com/pt/signup?ref=opennx) or [Pixel Goblin](https://pixelgoblin.link/r/awarelocale28) by visiting the main hub at the **[OpenNX Index Forwarder Portal](https://opennx.github.io/)**.
+Because the underlying libraries and indices shift over time, you can actively inspect current configurations or find alternative public configurations like [Magic Monkei](https://dashboard.magicmonkei.com/pt/signup?ref=opennx) or [GameUpdate](https://gameupdate.org/r/trsfe5km) by visiting the main hub at the **[OpenNX Index Forwarder Portal](https://opennx.github.io/)**.
 
 If your library screen fails to populate after entering the configuration steps above, it is rarely a problem with Cyberfoil itself. Instead, the backend endpoint or index host might be undergoing scheduled data syncs or suffering an unexpected downtime window. Before tearing your system configurations apart, always check the operational status of the index mirrors using the live tracker dashboard over at the **[Tinfoil Shops Status Dashboard](https://melogabriel.github.io/tinfoil-shops-status/)**.
 
