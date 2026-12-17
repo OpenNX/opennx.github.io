@@ -94,6 +94,27 @@ Username: your-username
 Password: your-password
 Title: GameUpdate
 ```
+### Sakura Shop
+
+```
+Protocol: https
+Host: sakurashop.st
+Path: 
+Username: 
+Password: 
+Title: Sakura Shop
+```
+
+Cyberfoil Shop version:
+```
+Protocol: https
+Host: sakurashop.st
+Port: 443
+Path: /shop.json
+Username: 
+Password: 
+Title: Sakura Shop
+```
 
 ### Port NX
 
