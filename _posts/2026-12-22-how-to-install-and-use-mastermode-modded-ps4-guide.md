@@ -98,7 +98,7 @@ Yes. When you open **Installation Options** for a title, MasterMode automaticall
 ### How many consoles can I use with one MasterMode account?
 According to the subscription settings in the app, the Annual Plan supports up to **3 consoles**.
 
-### Why isn't `MasterMode.pkg` installing from the browser?
+### Why isn't MasterMode.pkg installing from the browser?
 Confirm that **GoldHEN** is currently active and that **Enable BinLoader Server** is checked under **Settings → GoldHEN → Server Settings**. Also keep the browser tab open until the progress bar finishes and shows a checkmark.
 
 ---
