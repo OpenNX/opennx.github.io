@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "How to Install and Use MasterMode on a Modded PS4 (GoldHEN Guide)"
-description: "Step-by-step guide to installing and using MasterMode on a jailbroken PS4 running GoldHEN. Learn how to enable BinLoader, install MasterMode.pkg, and manage PS4 homebrew downloads."
+title: "How to Install and Use MasterMode App on a Modded PS4 (GoldHEN Guide)"
+description: "Step-by-step guide to installing and using MasterMode App on a jailbroken PS4 running GoldHEN. Learn how to enable BinLoader, install MasterMode.pkg, and manage PS4 homebrew downloads."
 date: 2026-12-22 10:42:00 +0000
 categories: guides tutorial
 ---
@@ -14,7 +14,7 @@ In this guide, you will learn how to enable GoldHEN's BinLoader Server, install 
 
 ---
 
-## Requirements to Install MasterMode on PS4
+## Requirements to Install MasterMode App on PS4
 
 Before starting the installation, make sure you have:
 
@@ -24,7 +24,7 @@ Before starting the installation, make sure you have:
 
 ---
 
-## Part 1: How to Install MasterMode on a Jailbroken PS4
+## Part 1: How to Install MasterMode App on a Jailbroken PS4
 
 Follow these steps to install the MasterMode `.pkg` file directly from your PS4 browser:
 
@@ -50,9 +50,9 @@ Follow these steps to install the MasterMode `.pkg` file directly from your PS4 
 
 ---
 
-## Part 2: How to Use MasterMode on PS4
+## Part 2: How to Use MasterMode App on PS4
 
-Once installed, the left-hand sidebar gives you access to every section of the MasterMode interface.
+Once installed, the left-hand sidebar gives you access to every section of the MasterMode App interface.
 
 <video width="100%" controls playsinline>
   <source src="{{ '/assets/videos/mastermode-demo.mp4' | relative_url }}" type="video/mp4">
@@ -65,7 +65,7 @@ Once installed, the left-hand sidebar gives you access to every section of the M
 
 ### Firmware-Aware Installation Options
 * Select **Choose what to install** on a game's page to open the **Installation Options** screen.
-* MasterMode automatically detects your **PS4 firmware version** and highlights compatible versions.
+* MasterMode App automatically detects your **PS4 firmware version** and highlights compatible versions.
 * Choose the **Base Game**, **Update**, and any **DLCs** you want (or use **Select all DLCs**).
 * Press **Install selection** to send everything to your download queue.
 
@@ -89,13 +89,13 @@ Once installed, the left-hand sidebar gives you access to every section of the M
 
 ## Frequently Asked Questions (FAQ)
 
-### Do I need a USB drive to install MasterMode on PS4?
+### Do I need a USB drive to install MasterMode App on PS4?
 No. By enabling the **BinLoader Server** in GoldHEN and visiting `pkg.mastermode.app` in your PS4 browser, you can download and install `MasterMode.pkg` directly without a USB flash drive.
 
-### Does MasterMode check PS4 firmware compatibility?
+### Does MasterMode App check PS4 firmware compatibility?
 Yes. When you open **Installation Options** for a title, MasterMode automatically detects your console's PS4 firmware version and highlights compatible base games and updates.
 
-### How many consoles can I use with one MasterMode account?
+### How many consoles can I use with one MasterMode App account?
 According to the subscription settings in the app, the Annual Plan supports up to **3 consoles**.
 
 ### Why isn't MasterMode.pkg installing from the browser?
